@@ -1,0 +1,7 @@
+# local ignores - chisel8gauge
+dist/
+.env.local
+.direnv/
+.vscode/
+*.tar.gz
+.env
